@@ -1,0 +1,9 @@
+*.xlsx
+*.xls*
+*.csv
+*.exe
+*.zip
+.env*
+.venv/
+__pycache__/
+*.py[cod]
